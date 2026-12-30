@@ -1,0 +1,17 @@
+country,size_band,mode,shipments,value_usd,freight_pct
+Haiti,1: under 25k,Air,225,1584605.0,55.1
+Haiti,1: under 25k,Ocean,7,43846.0,43.1
+Haiti,2: 25k-100k,Air,60,3066058.0,17.4
+Haiti,2: 25k-100k,Ocean,3,214109.0,6.7
+Haiti,3: 100k-500k,Air,62,14760368.0,10.4
+Haiti,3: 100k-500k,Ocean,16,4412757.0,3.1
+Haiti,4: 500k+,Air,10,7090730.0,10.4
+Haiti,4: 500k+,Ocean,10,7466856.0,1.8
+Rwanda,1: under 25k,Air,97,866024.0,36.6
+Rwanda,1: under 25k,Ocean,1,13720.0,147.2
+Rwanda,2: 25k-100k,Air,79,4318980.0,20.2
+Rwanda,2: 25k-100k,Ocean,1,72721.0,12.5
+Rwanda,3: 100k-500k,Air,86,19840523.0,11.6
+Rwanda,3: 100k-500k,Ocean,5,1746790.0,7.3
+Rwanda,4: 500k+,Air,21,15765446.0,7.8
+Rwanda,4: 500k+,Ocean,12,9345051.0,5.2

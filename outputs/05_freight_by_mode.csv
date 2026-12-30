@@ -1,0 +1,6 @@
+mode,shipments,value_usd,freight_usd,freight_pct_value
+Air,4115,590538562.0,43038624.0,7.3
+Truck,1166,540931067.0,11865688.0,2.2
+Air Charter,424,232725132.0,8926108.0,3.8
+Ocean,282,115077341.0,3590729.0,3.1
+Not recorded,211,39705466.0,1396700.0,3.5

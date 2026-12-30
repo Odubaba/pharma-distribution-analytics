@@ -1,0 +1,14 @@
+-- Create the date table first (Modeling > New table), then mark it as a date table
+dim_date = CALENDAR(DATE(2006,1,1), DATE(2015,12,31))
+Year = YEAR(dim_date[Date])          -- calculated column on dim_date
+
+-- Measures (Modeling > New measure, one at a time)
+Lines = COUNTROWS(fact_line)
+Shipment Value = SUM(fact_line[value_usd])
+On-Time % = AVERAGE(fact_line[on_time])
+Late Lines = CALCULATE([Lines], fact_line[on_time] = 0)
+Median Lead Days = MEDIAN(fact_line[lead_days])
+Costable Freight = CALCULATE(SUM(fact_freight[freight_usd]), fact_freight[costable] = 1)
+Costable Value = CALCULATE(SUM(fact_freight[value_usd]), fact_freight[costable] = 1)
+Freight % of Value = DIVIDE([Costable Freight], [Costable Value])
+Freight Coverage % = DIVIDE([Costable Value], SUM(fact_freight[value_usd]))
